@@ -1,0 +1,62 @@
+.about-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  background-color: #f9f9f9;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.about-title {
+  font-size: 36px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 40px;
+  color: #388e3c;
+}
+
+.about-content {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.Abhipara,
+.buspara,
+.trainpara,
+.hotelspara {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #555;
+}
+
+.about-section-title {
+  font-size: 26px;
+  font-weight: 600;
+  color: #388e3c;
+  margin-bottom: 10px;
+}
+
+.about-section-icon {
+  width: 40px;
+  height: 40px;
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
+@media (min-width: 768px) {
+  .about-content {
+    gap: 50px;
+  }
+
+  .about-section-title {
+    font-size: 28px;
+  }
+
+  .Abhipara,
+  .buspara,
+  .trainpara,
+  .hotelspara {
+    font-size: 20px;
+  }
+}

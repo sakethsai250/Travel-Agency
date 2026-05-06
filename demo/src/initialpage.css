@@ -1,0 +1,66 @@
+/* Overall header styles */
+.headerForGreet {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center align content */
+    justify-content: center; /* Center vertically */
+    height: 70vh; /* Full viewport height */
+    background-color: #d0f0c0; /* Light green background */
+    color: #2e7d32; /* Dark green text */
+    text-align: center; /* Center text */
+    font-family: 'Arial', sans-serif; /* Font style */
+    padding: 20px; /* Padding around the content */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Subtle shadow for depth */
+}
+
+
+.imagelandingpage{
+    display: flex;
+    flex-direction: column;
+    width: 20%;
+}
+
+/* Heading styles */
+.greet {
+    font-size: 3em; /* Large heading */
+    margin-bottom: 10px; /* Space below heading */
+    font-weight: bold; /* Bold text */
+}
+
+.discription {
+    font-size: 1.2em; /* Large heading */
+    margin-bottom: 10px; /* Space below heading */
+    font-weight: italic; /* Bold text */
+    color: black;
+}
+
+/* Tagline styles */
+.tagline {
+    font-size: 1.5em; /* Medium tagline */
+    margin-bottom: 20px; /* Space below tagline */
+    font-style: italic; /* Italicize text for emphasis */
+    color: #388e3c;
+}
+
+/* Button container styles */
+.button-container {
+    margin-top: 20px; /* Space above button */
+}
+
+/* Button styles */
+.button-container button {
+    background-color: #388e3c; /* Button background color */
+    color: white; /* Text color */
+    border: none; /* Remove border */
+    border-radius: 5px; /* Rounded corners */
+    padding: 15px 30px; /* Padding for button */
+    font-size: 1.2em; /* Font size for button text */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s, transform 0.2s; /* Smooth transitions */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* Subtle shadow for button */
+}
+
+.button-container button:hover {
+    background-color: #2e7d32; /* Darker shade on hover */
+    transform: translateY(-2px); /* Lift effect on hover */
+}

@@ -1,0 +1,77 @@
+/* Overall form container styles */
+.loginform {
+    max-width: 400px; /* Maximum width for the form */
+    margin: 50px auto; /* Center the form horizontally with margin */
+    padding: 20px; /* Padding inside the form */
+    background-color: #f9f9f9; /* Light background color */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+/* Heading styles */
+.loginH1 {
+    text-align: center; /* Center the heading */
+    color: #388e3c; /* Dark green color */
+    margin-bottom: 20px; /* Space below heading */
+}
+
+
+
+.loginimagelogo{
+    width: 30%;
+    margin-right: 100%;
+    margin-top: 10%;
+   
+    
+    
+}
+
+/* Label styles */
+label {
+    font-weight: bold; /* Bold labels for emphasis */
+    display: block; /* Block display for labels */
+    margin-bottom: 5px; /* Space below labels */
+}
+
+/* Input field styles */
+.loginid,
+.loginpassword {
+    width: 100%; /* Full width of the container */
+    padding: 10px; /* Padding inside input fields */
+    margin-bottom: 15px; /* Space below input fields */
+    border: 1px solid #ccc; /* Light gray border */
+    border-radius: 4px; /* Rounded corners */
+    font-size: 1em; /* Font size */
+    transition: border-color 0.3s; /* Smooth transition for border color */
+}
+
+/* Input focus styles */
+.loginid:focus,
+.loginpassword:focus {
+    border-color: #388e3c; /* Change border color on focus */
+    outline: none; /* Remove default outline */
+}
+
+/* Error message styles */
+
+/* Button styles */
+.loginlogin,
+.loginsignup {
+    background-color: #388e3c; /* Button background color */
+    color: white; /* Text color */
+    border: none; /* Remove border */
+    border-radius: 5px; /* Rounded corners */
+    padding: 10px 20px; /* Padding for button */
+    font-size: 1em; /* Font size for button text */
+    cursor: pointer; /* Pointer cursor on hover */
+    width: 48%; /* Width for buttons to fit side by side */
+    transition: background-color 0.3s, transform 0.2s; /* Smooth transitions */
+    margin: 5px; /* Margin for spacing between buttons */
+}
+
+/* Button hover styles */
+.loginlogin:hover,
+.loginsignup:hover {
+    background-color: #2e7d32; /* Darker shade on hover */
+    transform: translateY(-2px); /* Lift effect on hover */
+}
